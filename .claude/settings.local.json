@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(md5sum *.ipynb)",
+      "Bash(certutil -hashfile Anisha_Task1_Prescription-parser.ipynb MD5)",
+      "Bash(certutil -hashfile FINAL_Task3_Prescription-parser.ipynb MD5)",
+      "Bash(certutil -hashfile Anisha_Task1_Text_Classification.ipynb MD5)",
+      "Bash(certutil -hashfile FINAL_Task1_Text_Classification.ipynb MD5)",
+      "Bash(rm \"Anisha_Task1_Prescription-parser.ipynb\")",
+      "Bash(rm \"Anisha_Task1_Text_Classification.ipynb\")",
+      "Bash(mv \"Anisha_Singla_Task7_CartoonifyVideo.mp4\" \"cartoonify_video_demo.mp4\")",
+      "Bash(mv \"Anisha_Singla_Task7_Cartoonify.ipynb\" \"video_cartoonify.ipynb\")",
+      "Bash(mv \"Anisha_Task 6_Segment Objects from background  .ipynb\" \"object_segmentation.ipynb\")",
+      "Bash(mv \"Anisha_Task2_News Modeling.ipynb\" \"news_topic_modeling.ipynb\")",
+      "Bash(mv \"Anisha_Task4_Movie_Recommender.ipynb\" \"movie_recommender.ipynb\")",
+      "Bash(mv \"AnishaSingla_Task7_CartoonifyVideo.mp4\" \"cartoonify_video_demo.mp4\")",
+      "Bash(mv \"Anisha_Task5_Summarization.ipynb\" \"text_summarization.ipynb\")",
+      "Bash(mv \"FINAL_Task1_Text_Classification.ipynb\" \"text_classification.ipynb\")",
+      "Bash(mv \"FINAL_Task3_Prescription-parser.ipynb\" \"prescription_parser.ipynb\")"
+    ]
+  }
+}
